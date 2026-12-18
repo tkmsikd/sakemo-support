@@ -34,7 +34,7 @@ title: Sakemo プライバシーポリシー
 
 このサイトは GitHub Pages を利用しています。GitHub はセキュリティのためアクセス元の IP アドレスを記録します。詳しくは [GitHub の説明](https://docs.github.com/ja/pages/getting-started-with-github-pages/what-is-github-pages) をご覧ください。
 
-IkedaWorks は、お問い合わせでお預かりした返信先とご相談内容を、調査と返信のために使用します。お問い合わせ内容の削除のご相談も、[サポート窓口](./)で受け付けます。
+お問い合わせには Google フォームを使用します。返信用メールアドレスとご相談内容は Google フォームに保存され、IkedaWorks が調査と返信のために使用します。回答は公開されません。お問い合わせ内容の削除のご相談も、[お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSdlkga58e8k8DBLBDZ_xMr4YJ7s5aijfz1sy0MGSHQL2vq_nQ/viewform)で受け付けます。Google による情報の取り扱いは [Google プライバシーポリシー](https://policies.google.com/privacy?hl=ja) をご覧ください。
 
 ## 関連情報
 

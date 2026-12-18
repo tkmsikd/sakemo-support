@@ -18,6 +18,10 @@ Sakemo の設定で「写真のEXIFを使う」をオンにした後、撮影場
 
 ## お問い合わせ
 
+[Sakemo に問い合わせる（Google フォーム）](https://docs.google.com/forms/d/e/1FAIpQLSdlkga58e8k8DBLBDZ_xMr4YJ7s5aijfz1sy0MGSHQL2vq_nQ/viewform)
+
+Google アカウントへのログインは不要です。返信用メールアドレスとお問い合わせ内容をご入力ください。回答は公開されません。
+
 不具合の場合は、Sakemo のバージョン、iPhone の機種、iOS のバージョン、問題が起きた操作をお知らせください。写真、ZIP、正確な位置情報、パスワードは送らないでください。
 
 [プライバシーポリシー](./privacy.html)
